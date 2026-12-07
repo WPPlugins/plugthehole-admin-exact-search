@@ -1,0 +1,112 @@
+# German (Germany) translations for PlugTheHole Admin Exact Search.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PlugTheHole Admin Exact Search
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PlugTheHole Admin Exact Search 1.2.0\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-22 22:36+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: de_DE\n"
+"Language-Team: de_DE <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "PlugTheHole Admin Exact Search"
+msgstr "PlugTheHole Admin Exact Search"
+
+msgid ""
+"Also remove this plugin's saved settings during deactivation?\n"
+"\n"
+"OK = yes, fully clean up settings.\n"
+"Cancel = no, just deactivate and keep the settings."
+msgstr ""
+"Auch die gespeicherten Einstellungen dieses Plugins beim Deaktivieren löschen?\n"
+"\n"
+"OK = Ja, alle Einstellungen löschen.\n"
+"Abbrechen = Nein, nur deaktivieren und Einstellungen behalten."
+
+msgid "Exact match found:"
+msgstr "Exakte Übereinstimmung gefunden:"
+
+msgid "Exact matches found:"
+msgstr "Exakte Übereinstimmungen gefunden:"
+
+msgid ""
+"Find pages, posts, and custom content faster. Exact title matches appear first, "
+"followed by other matching results."
+msgstr ""
+"Finden Sie Seiten, Beiträge und eigene Inhalte schneller. Exakte "
+"Titelübereinstimmungen stehen zuerst, gefolgt von weiteren Treffern."
+
+msgid "Enabled post types"
+msgstr "Aktivierte Inhaltstypen"
+
+msgid "Fast title-only mode"
+msgstr "Schnelle Suche nur in Titeln"
+
+msgid "Search only post titles for selected post types. This is usually the fastest option."
+msgstr ""
+"Nur die Titel der ausgewählten Inhaltstypen durchsuchen. Dies ist meist die "
+"schnellste Option."
+
+msgid "Show exact matches first"
+msgstr "Exakte Übereinstimmungen zuerst anzeigen"
+
+msgid ""
+"Keep all matching results visible, but always place exact title matches above the "
+"broader partial matches."
+msgstr ""
+"Alle passenden Ergebnisse behalten, exakte Titel jedoch vor teilweisen "
+"Übereinstimmungen anzeigen."
+
+msgid "Include slug search"
+msgstr "Auch Slugs durchsuchen"
+
+msgid "Also allow the slug to match during admin searches."
+msgstr "Bei der Suche im Administrationsbereich auch Treffer in Slugs berücksichtigen."
+
+msgid "Include ID search"
+msgstr "Auch nach ID suchen"
+
+msgid "If the search term is numeric, also allow a post ID match."
+msgstr "Wenn der Suchbegriff eine Zahl ist, auch nach der Beitrags-ID suchen."
+
+msgid "Prioritise titles that start with the search"
+msgstr "Titel mit dem Suchbegriff am Anfang bevorzugen"
+
+msgid ""
+"After exact matches, titles that begin with the search term are shown above looser "
+"matches."
+msgstr ""
+"Nach exakten Treffern Titel mit dem Suchbegriff am Anfang vor weniger genauen "
+"Treffern anzeigen."
+
+msgid "Highlight exact matches in the table"
+msgstr "Exakte Übereinstimmungen in der Tabelle hervorheben"
+
+msgid "Add a visible highlight to rows that exactly match the current search term."
+msgstr "Zeilen hervorheben, deren Titel genau dem Suchbegriff entspricht."
+
+msgid "Show exact match notice"
+msgstr "Hinweis zu exakten Treffern anzeigen"
+
+msgid "Show a small success notice above the results table when an exact match is found."
+msgstr ""
+"Über der Ergebnistabelle einen kurzen Hinweis anzeigen, wenn ein exakter Treffer "
+"gefunden wurde."
+
+msgid "Save Changes"
+msgstr "Änderungen speichern"
+

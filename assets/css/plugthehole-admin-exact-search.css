@@ -1,0 +1,13 @@
+.plugthehole-admin-exact-search-settings .form-table th {
+    width: 280px;
+}
+
+.plugthehole-admin-exact-search-checkbox-row {
+    display: inline-block;
+    margin-bottom: 6px;
+}
+
+#the-list tr.plugthehole-admin-exact-search-exact-match > th,
+#the-list tr.plugthehole-admin-exact-search-exact-match > td {
+    background: rgba(255, 235, 59, 0.22);
+}

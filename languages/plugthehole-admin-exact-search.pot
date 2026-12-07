@@ -1,0 +1,96 @@
+# Translations template for PlugTheHole Admin Exact Search.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PlugTheHole Admin Exact Search
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PlugTheHole Admin Exact Search 1.2.0\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-22 22:36+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Settings"
+msgstr ""
+
+msgid "PlugTheHole Admin Exact Search"
+msgstr ""
+
+msgid ""
+"Also remove this plugin's saved settings during deactivation?\n"
+"\n"
+"OK = yes, fully clean up settings.\n"
+"Cancel = no, just deactivate and keep the settings."
+msgstr ""
+
+msgid "Exact match found:"
+msgstr ""
+
+msgid "Exact matches found:"
+msgstr ""
+
+msgid ""
+"Find pages, posts, and custom content faster. Exact title matches appear first, "
+"followed by other matching results."
+msgstr ""
+
+msgid "Enabled post types"
+msgstr ""
+
+msgid "Fast title-only mode"
+msgstr ""
+
+msgid "Search only post titles for selected post types. This is usually the fastest option."
+msgstr ""
+
+msgid "Show exact matches first"
+msgstr ""
+
+msgid ""
+"Keep all matching results visible, but always place exact title matches above the "
+"broader partial matches."
+msgstr ""
+
+msgid "Include slug search"
+msgstr ""
+
+msgid "Also allow the slug to match during admin searches."
+msgstr ""
+
+msgid "Include ID search"
+msgstr ""
+
+msgid "If the search term is numeric, also allow a post ID match."
+msgstr ""
+
+msgid "Prioritise titles that start with the search"
+msgstr ""
+
+msgid ""
+"After exact matches, titles that begin with the search term are shown above looser "
+"matches."
+msgstr ""
+
+msgid "Highlight exact matches in the table"
+msgstr ""
+
+msgid "Add a visible highlight to rows that exactly match the current search term."
+msgstr ""
+
+msgid "Show exact match notice"
+msgstr ""
+
+msgid "Show a small success notice above the results table when an exact match is found."
+msgstr ""
+
+msgid "Save Changes"
+msgstr ""
+

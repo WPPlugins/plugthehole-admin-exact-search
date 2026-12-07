@@ -1,0 +1,112 @@
+# Dutch (Netherlands) translations for PlugTheHole Admin Exact Search.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PlugTheHole Admin Exact Search
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PlugTheHole Admin Exact Search 1.2.0\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-22 22:36+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl_NL\n"
+"Language-Team: nl_NL <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "PlugTheHole Admin Exact Search"
+msgstr "PlugTheHole Admin Exact Search"
+
+msgid ""
+"Also remove this plugin's saved settings during deactivation?\n"
+"\n"
+"OK = yes, fully clean up settings.\n"
+"Cancel = no, just deactivate and keep the settings."
+msgstr ""
+"Ook de opgeslagen instellingen van deze plugin verwijderen bij het deactiveren?\n"
+"\n"
+"OK = ja, alle instellingen verwijderen.\n"
+"Annuleren = nee, alleen deactiveren en instellingen bewaren."
+
+msgid "Exact match found:"
+msgstr "Exacte overeenkomst gevonden:"
+
+msgid "Exact matches found:"
+msgstr "Exacte overeenkomsten gevonden:"
+
+msgid ""
+"Find pages, posts, and custom content faster. Exact title matches appear first, "
+"followed by other matching results."
+msgstr ""
+"Vind pagina’s, berichten en aangepaste inhoud sneller. Exacte titelovereenkomsten "
+"verschijnen eerst, gevolgd door overige zoekresultaten."
+
+msgid "Enabled post types"
+msgstr "Ingeschakelde berichttypen"
+
+msgid "Fast title-only mode"
+msgstr "Snelle zoekmodus: alleen titel"
+
+msgid "Search only post titles for selected post types. This is usually the fastest option."
+msgstr ""
+"Zoek alleen in titels voor de geselecteerde berichttypen. Dit is doorgaans de snelste"
+" optie."
+
+msgid "Show exact matches first"
+msgstr "Toon exacte overeenkomsten eerst"
+
+msgid ""
+"Keep all matching results visible, but always place exact title matches above the "
+"broader partial matches."
+msgstr ""
+"Behoud alle overeenkomende resultaten, maar plaats exacte titels altijd boven "
+"gedeeltelijke overeenkomsten."
+
+msgid "Include slug search"
+msgstr "Ook in slugs zoeken"
+
+msgid "Also allow the slug to match during admin searches."
+msgstr "Sta ook overeenkomsten in slugs toe tijdens het zoeken in het beheer."
+
+msgid "Include ID search"
+msgstr "Ook op ID zoeken"
+
+msgid "If the search term is numeric, also allow a post ID match."
+msgstr "Als de zoekterm een getal is, zoek dan ook op bericht-ID."
+
+msgid "Prioritise titles that start with the search"
+msgstr "Geef voorrang aan titels die beginnen met de zoekterm"
+
+msgid ""
+"After exact matches, titles that begin with the search term are shown above looser "
+"matches."
+msgstr ""
+"Toon na exacte overeenkomsten de titels die met de zoekterm beginnen vóór minder "
+"sterke overeenkomsten."
+
+msgid "Highlight exact matches in the table"
+msgstr "Markeer exacte overeenkomsten in de tabel"
+
+msgid "Add a visible highlight to rows that exactly match the current search term."
+msgstr "Markeer rijen waarvan de titel exact overeenkomt met de zoekterm."
+
+msgid "Show exact match notice"
+msgstr "Melding bij exacte overeenkomst tonen"
+
+msgid "Show a small success notice above the results table when an exact match is found."
+msgstr ""
+"Toon een kleine melding boven de resultaten wanneer een exacte overeenkomst is "
+"gevonden."
+
+msgid "Save Changes"
+msgstr "Wijzigingen opslaan"
+
